@@ -1,0 +1,10 @@
+{
+    "name":"Lapsi js",
+    "version": "0.1.0",
+    "main": "lapsi.js",
+    "type": "module",
+
+    "author": "Ishan Koirala",
+    "license":"AGPL-3.0-only"
+
+}
